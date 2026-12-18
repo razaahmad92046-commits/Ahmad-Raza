@@ -1,0 +1,6 @@
+{
+  "name": "Apex Velocity",
+  "description": "Full-screen 3D supercar endless racing game with dynamic day/night cycles, weather effects, custom car paint garage, and multiple camera views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Apex Velocity</string>
+    <string name="menu_play">RACE NOW</string>
+    <string name="menu_garage">GARAGE</string>
+    <string name="menu_cars">SUPERCARS</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="menu_exit">EXIT</string>
+    <string name="btn_back">Back</string>
+    <string name="cd_steer_left">Steer Left</string>
+    <string name="cd_steer_right">Steer Right</string>
+    <string name="cd_accelerate">Accelerate</string>
+    <string name="cd_brake">Brake</string>
+    <string name="cd_nitro">Nitro Boost</string>
+    <string name="cd_camera_toggle">Switch Camera View</string>
+    <string name="cd_pause_game">Pause Race</string>
+    <string name="cd_weather_toggle">Cycle Weather</string>
+    <string name="cd_time_toggle">Toggle Day or Night</string>
+</resources>
